@@ -1,4 +1,4 @@
-Welcome to the jars wiki!
+Welcome to the JARS wiki!
 
 Use cases
 ---------
