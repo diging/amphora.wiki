@@ -1,1 +1,1 @@
-<img src="https://github.com/erickpeirson/jars/raw/master/docs/jar.jpg" height="100" />
+<img src="https://raw.githubusercontent.com/erickpeirson/jars/master/docs/jar.png" height="100" />
