@@ -8,4 +8,7 @@ We use central authentication for many of our web applications, including Amphor
 ![](resources/images/access_github_authorize.png)
 
 5. Once authorization is complete, you should be redirected back to Amphora. You'll should see a screen that says "Almost there!".
+
+![](resources/images/access_github_inactive.png)
+
 6. Email Erick to request account authorization (erick.peirson@asu.edu).
