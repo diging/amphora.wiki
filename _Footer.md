@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/erickpeirson/jars/master/docs/jar.png" height="100" />
+Amphora documentation is provided under a [CC0 1.0 Universal (CC0 1.0) license](https://creativecommons.org/publicdomain/zero/1.0/).
