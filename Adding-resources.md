@@ -10,7 +10,7 @@ You can also start adding a resource (from anywhere in the app) by clicking on t
 
 We're going to upload a file, so select that option when prompted.
 
-![](resources/images/add_resource_choose mode.png)
+![](resources/images/add_resource_choose_mode.png)
 
 Select the file that you'd like to upload from your computer, and click the green "Upload" button. In the current version there is no progress bar, but most browsers will show the upload progress in the status bar at the bottom of your browser window.
 
