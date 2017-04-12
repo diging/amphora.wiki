@@ -5,7 +5,7 @@ Getting Started
 1. [Getting access](Getting-access-to-Amphora)
 2. [Creating and managing collections](Creating-and-managing-collections)
 3. [Adding resources to your collections](Adding-resources)
-4. [Controlling access collections & resources](controlling_access)
+4. Controlling access collections & resources
 
 Curation & Metadata Development
 -------------------------------
